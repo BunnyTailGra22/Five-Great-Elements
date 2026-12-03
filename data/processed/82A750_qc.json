@@ -1,5 +1,5 @@
 {
-  "total_rows": 13485,
+  "total_rows": 13486,
   "sentinel_masked": {
     "Tx": 724,
     "TxMaxAbs": 724,
@@ -21,17 +21,17 @@
   },
   "non_numeric": {},
   "valid_counts": {
-    "Tx": 12317,
-    "TxMaxAbs": 12316,
-    "TxMinAbs": 12315,
-    "RH": 12276,
-    "WS": 12428,
-    "Precp": 12406,
-    "SunShine": 4739,
-    "GloblRad": 11978,
-    "TxSoil0cm": 3182,
-    "TxSoil5cm": 3182,
-    "TxSoil10cm": 3182,
-    "TxSoil20cm": 3182
+    "Tx": 12318,
+    "TxMaxAbs": 12317,
+    "TxMinAbs": 12316,
+    "RH": 12277,
+    "WS": 12429,
+    "Precp": 12407,
+    "SunShine": 4740,
+    "GloblRad": 11979,
+    "TxSoil0cm": 3183,
+    "TxSoil5cm": 3183,
+    "TxSoil10cm": 3183,
+    "TxSoil20cm": 3183
   }
 }
